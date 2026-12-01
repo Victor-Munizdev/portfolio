@@ -18,8 +18,8 @@ export const services: Service[] = [
   {
     name: { pt: "APIs e integrações", en: "APIs and integrations" },
     description: {
-      pt: "APIs REST, webhooks e integrações com pagamentos, serviços externos e IA.",
-      en: "REST APIs, webhooks and integrations with payments, third-party services and AI.",
+      pt: "APIs REST, webhooks e integrações com pagamentos e serviços externos.",
+      en: "REST APIs, webhooks and integrations with payment providers and third-party services.",
     },
   },
   {
