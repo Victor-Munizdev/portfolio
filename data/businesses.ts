@@ -2,11 +2,18 @@ import type { Localized } from "@/lib/i18n"
 
 interface Business {
   name: string
-  href: string
+  href?: string
   description: Localized
 }
 
 export const businesses: Business[] = [
+  {
+    name: "EmpreElas",
+    description: {
+      pt: "Responsável pela estratégia, arquitetura e operação tecnológica do negócio.",
+      en: "Responsible for the business’s technology strategy, architecture and operations.",
+    },
+  },
   {
     name: "Reavy Financial",
     href: "https://financial.reavycompany.com/",
