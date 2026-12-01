@@ -31,9 +31,9 @@ const pt = {
     ctaProject: "Falar sobre um projeto",
     pipelineLabel: "O caminho que eu cubro em uma entrega",
     counts: [
-      { value: "12+", label: "projetos lançados" },
+      { value: "25+", label: "projetos lançados" },
       { value: "3+", label: "anos desenvolvendo produtos" },
-      { value: "5+", label: "sistemas e MVPs entregues" },
+      { value: "15+", label: "sistemas e MVPs entregues" },
     ],
   },
   proof: {
@@ -131,9 +131,9 @@ const en: Dictionary = {
     ctaProject: "Discuss a project",
     pipelineLabel: "The path I cover in a delivery",
     counts: [
-      { value: "12+", label: "projects shipped" },
+      { value: "25+", label: "projects shipped" },
       { value: "3+", label: "years building products" },
-      { value: "5+", label: "systems and MVPs delivered" },
+      { value: "15+", label: "systems and MVPs delivered" },
     ],
   },
   proof: {
