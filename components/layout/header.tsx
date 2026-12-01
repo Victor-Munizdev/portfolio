@@ -12,6 +12,7 @@ export function Header({ locale }: { locale: Locale }) {
   const items = [
     { href: "#cases", label: t.nav.cases },
     { href: "#experience", label: t.nav.experience },
+    { href: "#businesses", label: t.nav.businesses },
     { href: "#process", label: t.nav.process },
     { href: "#stack", label: t.nav.stack },
     { href: "#services", label: t.nav.services },
@@ -26,7 +27,7 @@ export function Header({ locale }: { locale: Locale }) {
         </a>
 
         <nav aria-label={t.nav.label} className="hidden lg:block">
-          <ul className="flex items-center gap-8">
+          <ul className="flex items-center gap-5">
             {items.map((item) => (
               <li key={item.href}>
                 <a href={item.href} className="link-line text-sm text-text-2 transition-colors duration-200 hover:text-bone">

@@ -1,6 +1,7 @@
 import { Footer } from "@/components/layout/footer"
 import { Header } from "@/components/layout/header"
 import { SmoothScroll } from "@/components/motion/smooth-scroll"
+import { Businesses } from "@/components/sections/businesses"
 import { Cases } from "@/components/sections/cases"
 import { Contact } from "@/components/sections/contact"
 import { Credentials } from "@/components/sections/credentials"
@@ -33,6 +34,7 @@ export function HomePage({ locale }: { locale: Locale }) {
           <Proof locale={locale} />
           <Cases locale={locale} />
           <Experience locale={locale} />
+          <Businesses locale={locale} />
           <Process locale={locale} />
           <Stack locale={locale} />
           <Services locale={locale} />

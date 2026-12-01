@@ -13,6 +13,7 @@ const pt = {
     label: "Navegação principal",
     cases: "Cases",
     experience: "Experiência",
+    businesses: "Negócios",
     process: "Processo",
     stack: "Stack",
     services: "Serviços",
@@ -57,6 +58,11 @@ const pt = {
     title: "Experiência",
     lead: "Hoje atuo com ownership end-to-end sobre aplicações em produção: do código à infraestrutura e à sustentação.",
     earlier: "Antes disso",
+  },
+  businesses: {
+    title: "Negócios que participo",
+    lead: "Atuo como CTO em empresas que desenvolvem soluções para diferentes mercados.",
+    visit: "Conhecer",
   },
   process: {
     title: "Como eu trabalho",
@@ -107,6 +113,7 @@ const en: Dictionary = {
     label: "Main navigation",
     cases: "Case studies",
     experience: "Experience",
+    businesses: "Businesses",
     process: "Process",
     stack: "Stack",
     services: "Services",
@@ -151,6 +158,11 @@ const en: Dictionary = {
     title: "Experience",
     lead: "Today I work with end-to-end ownership of production applications: from code to infrastructure and production support.",
     earlier: "Before that",
+  },
+  businesses: {
+    title: "Businesses I’m involved in",
+    lead: "I serve as CTO at companies building solutions for different markets.",
+    visit: "Visit",
   },
   process: {
     title: "How I work",
