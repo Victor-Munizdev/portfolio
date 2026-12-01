@@ -27,7 +27,7 @@ const pt = {
     titleLead: "Desenvolvedor full-stack.",
     titleRest: ["Do problema à produção,", "e o que vem depois."],
     lead: "Sou Victor Muniz, Full-Stack Developer / Software Engineer. Assumo aplicações web de ponta a ponta: Next.js no frontend; NestJS, Prisma e PostgreSQL no backend; APIs, integrações, autenticação e autorização; CI/CD, Docker e Linux em VPS; segurança e sustentação em produção.",
-    ctaCases: "Ver cases",
+    ctaBusinesses: "Ver negócios",
     ctaProject: "Falar sobre um projeto",
     pipelineLabel: "O caminho que eu cubro em uma entrega",
     counts: [
@@ -127,7 +127,7 @@ const en: Dictionary = {
     titleLead: "Full-stack developer.",
     titleRest: ["From problem to production,", "and everything after."],
     lead: "I'm Victor Muniz, a Full-Stack Developer / Software Engineer. I take end-to-end ownership of web applications: Next.js on the frontend; NestJS, Prisma and PostgreSQL on the backend; APIs, third-party integrations, authentication and authorization; CI/CD pipelines, Docker and Linux on a VPS; security and production support.",
-    ctaCases: "See case studies",
+    ctaBusinesses: "See businesses",
     ctaProject: "Discuss a project",
     pipelineLabel: "The path I cover in a delivery",
     counts: [

@@ -25,8 +25,8 @@ export function Hero({ locale }: { locale: Locale }) {
           <p className="mt-8 max-w-prose text-lead text-text-2">{t.hero.lead}</p>
 
           <div className="mt-10 flex flex-wrap items-center gap-x-3 gap-y-4">
-            <ButtonLink href="#cases">
-              {t.hero.ctaCases}
+            <ButtonLink href="#businesses">
+              {t.hero.ctaBusinesses}
               <ArrowRight aria-hidden="true" strokeWidth={1.5} className="size-4" />
             </ButtonLink>
             <ButtonLink href="#contact" variant="secondary">

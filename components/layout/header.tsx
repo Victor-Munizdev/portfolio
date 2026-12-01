@@ -10,7 +10,6 @@ export function Header({ locale }: { locale: Locale }) {
   const t = dictionary[locale]
 
   const items = [
-    { href: "#cases", label: t.nav.cases },
     { href: "#experience", label: t.nav.experience },
     { href: "#businesses", label: t.nav.businesses },
     { href: "#process", label: t.nav.process },
