@@ -7,7 +7,6 @@ import { Credentials } from "@/components/sections/credentials"
 import { Experience } from "@/components/sections/experience"
 import { Hero } from "@/components/sections/hero"
 import { Process } from "@/components/sections/process"
-import { Proof } from "@/components/sections/proof"
 import { Services } from "@/components/sections/services"
 import { Stack } from "@/components/sections/stack"
 import { dictionary } from "@/data/dictionary"
@@ -30,7 +29,6 @@ export function HomePage({ locale }: { locale: Locale }) {
       <SmoothScroll>
         <main>
           <Hero locale={locale} />
-          <Proof locale={locale} />
           <Experience locale={locale} />
           <Businesses locale={locale} />
           <Process locale={locale} />
