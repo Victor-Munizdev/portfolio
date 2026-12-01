@@ -9,6 +9,7 @@ interface Business {
 export const businesses: Business[] = [
   {
     name: "EmpreElas",
+    href: "https://empreelas.com/",
     description: {
       pt: "Responsável pela estratégia, arquitetura e operação tecnológica do negócio.",
       en: "Responsible for the business’s technology strategy, architecture and operations.",
