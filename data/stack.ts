@@ -19,8 +19,8 @@ export const stackGroups: StackGroup[] = [
       en: "APIs and business rules that live on the server.",
     },
     items: {
-      pt: ["NestJS", "Node.js", "APIs REST", "Webhooks", "Autenticação e autorização", "Integrações com APIs externas"],
-      en: ["NestJS", "Node.js", "REST APIs", "Webhooks", "Authentication and authorization", "Third-party integrations"],
+      pt: ["NestJS","Laravel","Node.js"],
+      en: ["NestJS", "Laravel", "Node.js"],
     },
   },
   {

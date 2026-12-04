@@ -72,7 +72,7 @@ export const caseStudies: CaseStudy[] = [
       en: "ERP for logistics, finance and sales",
     },
     kind: { pt: "ERP sob medida e app mobile", en: "Custom ERP and mobile app" },
-    period: { pt: "2024 — 2025", en: "2024 — 2025" },
+    period: { pt: "2024 — 2026", en: "2024 — 2026" },
     problem: {
       pt: "A empresa, de brindes corporativos, precisava gerir logística, financeiro e vendas em um só sistema, incluindo o time que vende em campo.",
       en: "The company, which sells corporate gifts, needed to run logistics, finance and sales in one system, including the team selling in the field.",
@@ -100,8 +100,8 @@ export const caseStudies: CaseStudy[] = [
       ],
     },
     result: {
-      pt: "ERP entregue cobrindo logística, financeiro e vendas da operação.",
-      en: "ERP delivered covering the operation's logistics, finance and sales.",
+      pt: "ERP entregue cobrindo logística, financeiro e vendas da operação. Depois evoluiu para uma plataforma SaaS multi-tenant, que o cliente original continua usando em produção.",
+      en: "ERP delivered covering the operation's logistics, finance and sales. It later evolved into a multi-tenant SaaS platform, which the original client still uses in production.",
     },
     stack: ["PHP", "React Native", "JavaScript", "SQL", "Bootstrap"],
   },

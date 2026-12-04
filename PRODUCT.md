@@ -42,7 +42,7 @@ Página única, bilíngue: português em `/` e inglês em `/en`, cada um indexá
 
 - Números confirmados pelo Victor: 25+ projetos lançados, 3+ anos desenvolvendo produtos, 15+ sistemas e MVPs entregues.
 - Métricas medidas pelo próprio Victor (não auditadas por terceiros): Doce Manhã +15% no ticket médio nos primeiros 30 dias; Carioca Bartender +30% de conversão em 45 dias; Exposoft Alcina +200 acessos simultâneos com a plataforma estável.
-- Experiência: EmpreElas (2026—presente, cargo atual, São Paulo, presencial; só responsabilidades end-to-end com a stack principal, produto não descrito), Grupo Nasli (2024—2026; sistema de vistorias veiculares, permissões, integração Tabela FIPE; stack PHP/JS/React/SQL), VextoTech (2025), Hells Brindes (2024/2025; ERP + app React Native), Caio Bartender (2025), Analista Veicular no Grupo Nasli (2024).
+- Experiência: EmpreElas (mai 2026—presente, cargo atual, São Paulo, presencial; só responsabilidades end-to-end com a stack principal, produto não descrito), Grupo Nasli em duas posições: Analista de TI (out 2025—mai 2026; suporte, infraestrutura e desenvolvimento; evolução do sistema de vistorias; stack PHP/JS/React/SQL) e Analista Veicular (2024—out 2025; cargo operacional em que o sistema de vistorias começou a ser construído), Hells Brindes (2024—2026, freelance; ERP + app React Native, depois evoluído para SaaS multi-tenant), Caio Bartender (2025). VextoTech foi removida da experiência.
 - Screenshots em `public/website/`, certificados em `public/certificates/`.
 - Não existem: depoimentos, logos de clientes, benchmarks de performance, números de usuários além dos acima.
 
